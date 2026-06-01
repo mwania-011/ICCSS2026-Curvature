@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.bin
+
+outputs/
+checkpoints/
+results/

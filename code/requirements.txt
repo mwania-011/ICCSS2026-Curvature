@@ -1,0 +1,12 @@
+torch
+transformers
+datasets
+scipy
+numpy
+matplotlib
+pandas
+tqdm
+scikit-learn
+# optional retrieval packages
+# beir
+# faiss-cpu
